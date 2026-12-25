@@ -1,6 +1,6 @@
 # ComHub: 6-Kanal-UART-Wandler (TTL, RS-232, RS-422, RS-485)
 
-Hardware-Projekt: Schaltplan und Leiterplatte (Altium Designer) für ein Schnittstellenmodul mit sechs identischen Kanälen. Jeder Kanal wandelt ein UART-Signal mit 3,3 V (TTL) auf RS-232, RS-422 und RS-485. Die Platine wird über einen 24-poligen Pfostenstecker an ein FPGA-Board angeschlossen.
+Privates Hardware-Projekt: Schaltplan und Leiterplatte (Altium Designer) für ein Schnittstellenmodul mit sechs identischen Kanälen. Jeder Kanal wandelt ein UART-Signal mit 3,3 V (TTL) auf RS-232, RS-422 und RS-485. Die Platine wird über einen 24-poligen Pfostenstecker an ein FPGA-Board angeschlossen.
 
 ![3D-Ansicht](images/3D_Ansicht.png)
 
@@ -34,6 +34,7 @@ Als PDF mit allen Kanälen, dem Layout und der Stückliste: [docs/ComHub_Schaltp
 
 | Pfad | Inhalt |
 |---|---|
+| `hardware/` | Altium-Designer-Projekt: Projektdatei, Gesamtschaltplan (`main.SchDoc`), Kanal-Schaltplan (`UART.SchDoc`), Platine (`UTE-P2-6CH-V1.PcbDoc`) |
 | `docs/` | Schaltplan, Layout und Stückliste als PDF |
 | `images/` | 3D-Ansicht der Platine, Schaltplan eines Kanals |
 
